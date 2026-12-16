@@ -1,0 +1,7 @@
+{
+  "FullName": "TransferBufferGuardpve",
+  "Description": "Mitigates the Outgoing Reliable Buffer Overflow crash on server transfer by capping engram count, and optionally handling item overflow via ARK's native tribute-upload system.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56,
+  "Dependencies": []
+}
