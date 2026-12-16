@@ -5,7 +5,6 @@ Mitigates the Outgoing Reliable Buffer Overflow crash on server transfer by capp
 For ARK: Survival Evolved (ArkApi 3.56). Private backup of the confirmed-working build.
 
 - [`release`](release): the DLL and configs as running on the servers (webhooks, passwords and tokens blanked).
-- [`release-pve`](release-pve): the PvE cluster's copy of the configs.
 
 ## How it works
 **Commands**
@@ -26,7 +25,6 @@ For ARK: Survival Evolved (ArkApi 3.56). Private backup of the confirmed-working
 - `CommandText2`: Chat command that retrieves anything currently sitting in tribute storage - whatever was uploaded via the command above, plus anything auto-uploaded by overflow protection.
 - `RequireTributeTerminal`: When true (this server's setting), /upload and /download only work after the player has recently opened a tribute terminal (Obelisk/Supply Drop/Transmitter/Mission Terminal) - see TributeTerminalGraceSeconds for how...
 
-The `release-pve` folder holds the PvE cluster's copy.
 
 ## Install
 Copy the files in [`release`](release) into `ShooterGame/Binaries/Win64/ArkApi/Plugins/TransferBufferGuard/` and run `plugins.load TransferBufferGuard` (or restart the server).
